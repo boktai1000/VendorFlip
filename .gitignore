@@ -1,0 +1,13 @@
+# Built by tools/build.py
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows and macOS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

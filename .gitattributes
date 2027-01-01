@@ -1,0 +1,7 @@
+# Text files are stored and checked out with LF line endings (the game reads either; this keeps
+# the files the same on Windows and on GitHub's build machines).
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.zip binary

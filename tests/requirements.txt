@@ -1,0 +1,3 @@
+# Python packages the tests need (Lua 5.1 inside Python). Install with:
+#   python -m pip install -r tests/requirements.txt
+lupa==2.8

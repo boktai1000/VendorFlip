@@ -1,0 +1,14 @@
+<Bindings>
+    <Binding name="VENDORFLIP_BUY" category="BINDING_HEADER_VENDORFLIP">
+        VendorFlip_Buy()
+    </Binding>
+    <Binding name="VENDORFLIP_IGNORE" category="BINDING_HEADER_VENDORFLIP">
+        VendorFlip_IgnoreCurrent()
+    </Binding>
+    <Binding name="VENDORFLIP_PAUSE" category="BINDING_HEADER_VENDORFLIP">
+        VendorFlip_TogglePause()
+    </Binding>
+    <Binding name="VENDORFLIP_TOGGLE" category="BINDING_HEADER_VENDORFLIP">
+        VendorFlip_Toggle()
+    </Binding>
+</Bindings>

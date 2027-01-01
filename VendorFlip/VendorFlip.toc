@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: VendorFlip
+## Notes: Vendor flips: finds auction house listings priced below what a merchant pays and buys the most profitable one each time you click Buy.
+## Author: boktai1000
+## Version: 2.2.0
+## IconTexture: Interface\Icons\INV_Misc_Coin_02
+## SavedVariables: VendorFlipDB
+
+Core.lua
+Scan.lua
+Buy.lua
+Merchant.lua
+UI.lua
